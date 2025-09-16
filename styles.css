@@ -1,0 +1,451 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Tektur', sans-serif;
+}
+
+html {
+    font-size: 60%;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #362842;
+    color:white;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background-color: rgba(47, 38, 43, 0.5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.logo {
+    font-size: 5rem;
+    color:aquamarine;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+nav a {
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 3rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border-bottom: 4px solid transparent;
+    padding-bottom: 5px;
+}
+
+nav a:hover,
+nav a:active {
+    color: aquamarine;
+    border-bottom: 3px solid aquamarine;
+}
+
+section {
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+    overflow-x: hidden;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-image: url('Images/bg2.jpg');
+}
+
+.home .home-content h1 {
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    filter: drop-shadow(0 0 20px aquamarine);
+}
+
+span {
+    color: aquamarine;
+    filter: drop-shadow(0 0 20px aquamarine);
+}
+    
+.home-content h3{
+    font-size: 4rem;
+    margin-top: 1rem;
+    margin-bottom:1 rem;
+    font-weight: 700;
+}
+
+.home-img {
+    border-radius:20%;
+}
+
+.home-img img{
+    position: relative;
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid;
+    cursor: pointer;
+    transition: 0.2s linear;
+    animation: rotate 0.1s linear infinite;
+}
+
+.social-icons a {
+    display:inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 10rem;
+    height: 10rem;
+    background-color:transparent;
+    border:0.3rem solid aquamarine;
+    font-size: 7rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem;
+    color:white;
+}
+
+.social-icons a:hover{
+    color: black;
+    transform: scale(1.3) translateY(5px);
+    background-color: aquamarine;
+    box-shadow: 0 0 25px aquamarine;
+}
+
+.typing-text {
+    font-size: 40px;
+    font-weight: 600px;
+    min-width: 280px;
+}
+
+.typing-text span{
+    position: relative;
+}
+
+.typing-text span::before{
+    content: "Student";
+    animation: words 5s infinite;
+    color: aquamarine;
+}
+
+.typing-text span::after{
+    content: "";
+    position: absolute;
+    height: 100%;
+    animation: cursor 0.7s infinite;
+    border-right: 3px solid aquamarine;
+}
+
+@keyframes cursor {
+    to{
+        borderleft: 3px solid
+    }
+}
+
+@keyframes words {
+        0%, 20%{
+            content:"Guy";
+        }
+        21%, 40%{
+            content:"Man";
+        }
+        41%, 60%{
+            content:"Singed main";
+        }
+        61%, 80%{
+            content:"Aatrox main";
+        }
+        81%, 100%{
+            content:"League of Legends player";
+        }
+    }
+.home-content p{
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+
+.education h2{
+    flex: 1;
+    font-size: 4rem;
+    text-align: center;
+    background-color: blueviolet;
+    margin-top: 45px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.education-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.education-img img{
+    width: 500px;
+    border-radius: 60px;
+    display: block;
+    margin-top: 30px;
+}
+
+.education-item ul{
+    list-style-type: none;
+}
+
+.education-item{
+    font-size: 3rem;
+    background-color: #1b171b;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.skills h2{
+    font-size: 4rem;
+    text-align: center;
+    background-color: blueviolet;
+    margin-top: 45px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+.skills-item ul{
+    list-style-type: none;
+}
+
+.skills-item li::before {
+    content: "✓";
+    color: aquamarine;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.skills-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.skills-item{
+    font-size: 2.5rem;
+    background-color: #1b171b;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.experience h2{
+    font-size: 4rem;
+    text-align: center;
+    background-color: blueviolet;
+    margin-top: 45px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.experience-item ul{
+    list-style-type: none;
+}
+
+.experience-item{
+    font-size: 3rem;
+    background-color: #1b171b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.slideshow {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.slides{
+    margin-top: 20px;
+    position: relative;
+    display: none;
+}
+.slides img{
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.slides:first-child {
+    display: block;
+}
+
+.expslideshow button {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    font-size: 5rem;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    display: fixed;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.contact h2{
+    font-size: 4rem;
+    text-align: center;
+    background-color: blueviolet;
+    margin-top: 45px;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.contact-item ul{
+    list-style-type: none;
+}
+
+.contact-item{
+    font-size: 2.5rem;
+    position: relative;
+    background-color: #1b171b;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+footer {
+    background-color: #1b171b;
+    text-align: center;
+    font-size: 16px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+@media(max-width: 995px){
+    nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        border-bottom-left-radius: 2rem;
+        padding: 1rem solid;
+        border-left: 2px solid rgba(74, 208, 208, 0.8);
+        background-color: rgba(47, 38, 43, 0.5);
+        border-top: 0.1rem solid black;
+    }
+    nav.active{
+        display:flex;
+    }
+
+    nav a{
+        display: block;
+        font-size: 2rem;
+        margin: 1rem;
+    }
+
+    nav a:hover,
+    nav a:active {
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+        border-bottom: 0.5rem solid ;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home .home-img img {
+        width: 60vw;
+        margin-top: 10rem;
+    }
+    
+    .video-container {
+        max-width: 100%;
+        margin: auto;
+        border-radius: 20px;
+        border: 2px solid #ccc;
+    }
+
+    .video-container iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+    
+    .expslideshow {
+    margin-top: 20px;
+    width: 350px;
+    position: relative;
+    border: 2px solid #ccc;
+    border-radius: 20px; 
+    }
+
+    .slides {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     
+    }
+
+    .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    font-size: 24px;
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    user-select: none;
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+    .prev:hover, .next:hover {
+        background: rgba(0,0,0,0.8);
+    }
+
+    .education-img img{
+        width: 300px;
+    }
+
+}
